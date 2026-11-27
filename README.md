@@ -20,6 +20,7 @@
 - Learning new technologies
 - Developing projects
 - Improving problem-solving skills
+- [![My Skills](https://skillicons.dev/icons?i=c,java,py,html,css,mysql,git,github)](https://skillicons.dev)
 
 ## GitHub Profile
 [Visit My GitHub](https://github.com/Pragnay869)
